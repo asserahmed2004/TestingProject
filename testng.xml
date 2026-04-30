@@ -1,0 +1,13 @@
+﻿<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Herokuapp Test Suite">
+    <test name="All Tests">
+        <classes>
+            <class name="tests.LoginTest"/>
+            <class name="tests.CheckboxesTest"/>
+            <class name="tests.DropdownTest"/>
+            <class name="tests.AlertsTest"/>
+            <class name="tests.FileUploadTest"/>
+            <class name="tests.DragAndDropTest"/>
+        </classes>
+    </test>
+</suite>
